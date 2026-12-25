@@ -1,0 +1,535 @@
+# Copyright (C) TLY Pay
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: TLY Pay for GiveWP 1.0.3\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: tly-pay-for-givewp\n"
+
+#. Plugin Name of the plugin
+#: tly-pay-for-givewp.php
+#: src/Admin/Settings.php:343
+msgid "TLY Pay for GiveWP"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: tly-pay-for-givewp.php
+msgid "https://tlypay.com/integrations/givewp/"
+msgstr ""
+
+#. Description of the plugin
+#: tly-pay-for-givewp.php
+msgid "Accept one-time crypto donations in GiveWP, paid straight to your own wallet."
+msgstr ""
+
+#. Author of the plugin
+#: tly-pay-for-givewp.php
+msgid "TLY Pay"
+msgstr ""
+
+#. Author URI of the plugin
+#: tly-pay-for-givewp.php
+msgid "https://tlypay.com/"
+msgstr ""
+
+#: src/Admin/Connect.php:291
+msgid "You are not allowed to connect this store."
+msgstr ""
+
+#: src/Admin/Connect.php:310
+msgid "TLY Pay connection"
+msgstr ""
+
+#: src/Admin/Connect.php:376
+msgid "Your store is connected to TLY Pay."
+msgstr ""
+
+#: src/Admin/Connect.php:377
+msgid "The connection did not complete. Return to GiveWP to see the details and try again."
+msgstr ""
+
+#: src/Admin/Connect.php:379
+msgid "Return to GiveWP"
+msgstr ""
+
+#: src/Admin/Connect.php:380
+msgid "You can close this window."
+msgstr ""
+
+#: src/Admin/OrderReconcile.php:67
+msgid "Payment status check requested. The donation will update once the latest status is received."
+msgstr ""
+
+#: src/Admin/OrderReconcile.php:68
+msgid "This donation has no TLY Pay payment to reconcile yet."
+msgstr ""
+
+#: src/Admin/OrderReconcile.php:69
+msgid "Could not start the payment status check. Try again in a few minutes."
+msgstr ""
+
+#: src/Admin/OrderReconcile.php:71
+msgid "Reconcile"
+msgstr ""
+
+#: src/Admin/OrderReconcile.php:82
+msgid "You are not allowed to reconcile TLY Pay donations."
+msgstr ""
+
+#: src/Admin/Settings.php:76
+#: src/Admin/Settings.php:165
+msgid "Checkout mode"
+msgstr ""
+
+#: src/Admin/Settings.php:82
+msgid "Coin names"
+msgstr ""
+
+#: src/Admin/Settings.php:87
+#: src/Admin/Settings.php:215
+msgid "Checkout appearance"
+msgstr ""
+
+#: src/Admin/Settings.php:104
+msgid "Payment window on your site"
+msgstr ""
+
+#: src/Admin/Settings.php:105
+msgid "Hosted page on TLY Pay"
+msgstr ""
+
+#: src/Admin/Settings.php:157
+msgid "The payment window opens on your donation form, so donors stay on your site."
+msgstr ""
+
+#: src/Admin/Settings.php:158
+msgid "Donors pay on the TLY Pay payment page and return to your site afterwards."
+msgstr ""
+
+#: src/Admin/Settings.php:162
+msgid "Checkout"
+msgstr ""
+
+#: src/Admin/Settings.php:163
+msgid "Choose where donors pay. The hosted page is also used when the payment window cannot open."
+msgstr ""
+
+#: src/Admin/Settings.php:177
+msgid "Turn TLY Pay on or off in Payment Gateways > Gateways"
+msgstr ""
+
+#: src/Admin/Settings.php:203
+msgid "Accepted by your TLY Pay store"
+msgstr ""
+
+#: src/Admin/Settings.php:204
+msgid "Not enabled in your store yet"
+msgstr ""
+
+#: src/Admin/Settings.php:210
+msgid "Visual forms"
+msgstr ""
+
+#: src/Admin/Settings.php:211
+msgid "Option-based forms"
+msgstr ""
+
+#: src/Admin/Settings.php:216
+msgid "Choose the coin icons donors see for TLY Pay on your donation forms."
+msgstr ""
+
+#: src/Admin/Settings.php:218
+msgid "Preview"
+msgstr ""
+
+#: src/Admin/Settings.php:242
+msgid "Checkout icons"
+msgstr ""
+
+#: src/Admin/Settings.php:268
+msgid "No icons selected. Donation forms show the label without coin icons."
+msgstr ""
+
+#: src/Admin/Settings.php:273
+msgid "Show coin names under the label"
+msgstr ""
+
+#: src/Admin/Settings.php:275
+msgid "Change the label in Payment Gateways > Gateways"
+msgstr ""
+
+#: src/Admin/Settings.php:279
+msgid "Select exactly the coins your TLY Pay store accepts now"
+msgstr ""
+
+#: src/Admin/Settings.php:281
+msgid "Sync with TLY Pay store"
+msgstr ""
+
+#: src/Admin/Settings.php:320
+msgid "Not connected"
+msgstr ""
+
+#: src/Admin/Settings.php:321
+msgid "Connect your TLY Pay account"
+msgstr ""
+
+#: src/Admin/Settings.php:323
+msgid "Needs attention"
+msgstr ""
+
+#: src/Admin/Settings.php:324
+msgid "TLY Pay is unavailable on donation forms"
+msgstr ""
+
+#: src/Admin/Settings.php:326
+msgid "Not on in your forms"
+msgstr ""
+
+#: src/Admin/Settings.php:327
+#: src/Admin/Settings.php:330
+msgid "Your store is connected"
+msgstr ""
+
+#: src/Admin/Settings.php:329
+msgid "Connected"
+msgstr ""
+
+#: src/Admin/Settings.php:344
+msgid "Accept crypto donations. Donations complete automatically when a payment is confirmed."
+msgstr ""
+
+#: src/Admin/Settings.php:348
+msgid "Open TLY Pay account"
+msgstr ""
+
+#: src/Admin/Settings.php:363
+msgid "Install the current TLY Pay release ZIP to connect your account."
+msgstr ""
+
+#: src/Admin/Settings.php:365
+msgid "Authorize this website in TLY Pay. The plugin receives and saves the configuration for you."
+msgstr ""
+
+#: src/Admin/Settings.php:367
+msgid "A TLY Pay window opens. Sign in to your account; if your browser blocks the window, the same steps continue in this tab."
+msgstr ""
+
+#: src/Admin/Settings.php:368
+msgid "Check the website and payment permissions, then approve the connection."
+msgstr ""
+
+#: src/Admin/Settings.php:369
+msgid "This page updates automatically. Then turn TLY Pay on in Payment Gateways > Gateways."
+msgstr ""
+
+#: src/Admin/Settings.php:371
+msgid "Your site needs HTTPS, pretty permalinks, and the same currency as your TLY Pay store."
+msgstr ""
+
+#: src/Admin/Settings.php:373
+msgid "Donors cannot choose TLY Pay until this is fixed. Follow the message above, then reload this page. If the problem continues, reconnect your account."
+msgstr ""
+
+#: src/Admin/Settings.php:375
+msgid "Turn TLY Pay on so donors can choose it on your donation forms."
+msgstr ""
+
+#: src/Admin/Settings.php:375
+msgid "Open Payment Gateways > Gateways"
+msgstr ""
+
+#: src/Admin/Settings.php:377
+msgid "Donors can pay with TLY Pay on your donation forms, and donations complete when payments are confirmed."
+msgstr ""
+
+#: src/Admin/Settings.php:380
+msgid "Finish the connection in the TLY Pay window."
+msgstr ""
+
+#: src/Admin/Settings.php:380
+msgid "Refresh status"
+msgstr ""
+
+#: src/Admin/Settings.php:384
+msgid "Reconnect account"
+msgstr ""
+
+#: src/Admin/Settings.php:384
+#: src/Admin/Settings.php:469
+msgid "Connect account"
+msgstr ""
+
+#: src/Admin/Settings.php:387
+msgid "Retry connection"
+msgstr ""
+
+#: src/Admin/Settings.php:409
+msgid "Advanced"
+msgstr ""
+
+#: src/Admin/Settings.php:411
+msgid "Disconnecting stops TLY Pay on your donation forms. Donations and their payment history stay on this site."
+msgstr ""
+
+#: src/Admin/Settings.php:413
+msgid "Stop offering TLY Pay at checkout"
+msgstr ""
+
+#: src/Admin/Settings.php:414
+msgid "Disconnect"
+msgstr ""
+
+#. translators: %s: TLY Pay site name, Standard or Test.
+#: src/Admin/Settings.php:421
+#, php-format
+msgid "TLY Pay site: %s."
+msgstr ""
+
+#. translators: %s: TLY Pay site name, Standard or Test.
+#: src/Admin/Settings.php:421
+msgid "Test"
+msgstr ""
+
+#. translators: %s: TLY Pay site name, Standard or Test.
+#: src/Admin/Settings.php:421
+msgid "Standard"
+msgstr ""
+
+#: src/Admin/Settings.php:423
+msgid "The test site is for trying payments without real funds; connect to the standard site to take real donations."
+msgstr ""
+
+#: src/Admin/Settings.php:426
+msgid "Use standard site"
+msgstr ""
+
+#: src/Admin/Settings.php:426
+msgid "Use test site"
+msgstr ""
+
+#: src/Admin/Settings.php:472
+msgid "Donations"
+msgstr ""
+
+#: src/Admin/Settings.php:473
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Settings.php:488
+msgid "Setup guide"
+msgstr ""
+
+#: src/Admin/Settings.php:490
+msgid "TLY Pay account"
+msgstr ""
+
+#: src/Admin/Settings.php:502
+#: src/Admin/Settings.php:522
+msgid "You are not allowed to change TLY Pay settings."
+msgstr ""
+
+#: src/Admin/Settings.php:541
+msgid "Use the same store currency in GiveWP and your TLY Pay store. You do not need to reconnect: TLY Pay will return to checkout after the next automatic check, or when you reload this page."
+msgstr ""
+
+#: src/Admin/Settings.php:542
+msgid "TLY Pay returned an unexpected response. Your previous settings were kept."
+msgstr ""
+
+#: src/Admin/Settings.php:544
+msgid "Activate your store in TLY Pay, then reconnect."
+msgstr ""
+
+#: src/Admin/Settings.php:545
+msgid "Use the same store currency in GiveWP and your TLY Pay store, then reconnect."
+msgstr ""
+
+#: src/Admin/Settings.php:546
+msgid "In TLY Pay, open Integrations > Webhooks and enable payment notifications for this website. Then reconnect TLY Pay."
+msgstr ""
+
+#: src/Admin/Settings.php:547
+msgid "Connection is unavailable. Install the current TLY Pay plugin release."
+msgstr ""
+
+#: src/Admin/Settings.php:548
+msgid "This connection request expired. Start the connection again."
+msgstr ""
+
+#: src/Admin/Settings.php:549
+msgid "The connection was cancelled. Your existing settings were kept."
+msgstr ""
+
+#: src/Admin/Settings.php:550
+msgid "TLY Pay is connected and verified."
+msgstr ""
+
+#: src/Admin/Settings.php:551
+msgid "TLY Pay was disconnected. Connect an account to accept payments again."
+msgstr ""
+
+#: src/Admin/Settings.php:553
+msgid "Site saved. Connect your account."
+msgstr ""
+
+#: src/Admin/Settings.php:554
+msgid "Your store connection changed during the check. Sync again to update the checkout icons."
+msgstr ""
+
+#: src/Admin/Settings.php:555
+msgid "Checkout icons now match the coins your TLY Pay store accepts."
+msgstr ""
+
+#: src/Admin/Settings.php:556
+msgid "Choose Standard or Test."
+msgstr ""
+
+#: src/Admin/Settings.php:558
+msgid "Check \"Stop offering TLY Pay at checkout\" before disconnecting."
+msgstr ""
+
+#: src/Admin/Settings.php:559
+msgid "Reconnect your TLY Pay account to restore payment access."
+msgstr ""
+
+#: src/Admin/Settings.php:560
+msgid "Your TLY Pay connection key is no longer valid. Reconnect your account."
+msgstr ""
+
+#: src/Admin/Settings.php:561
+msgid "TLY Pay rejected your store's connection. Reconnect your account to authorize this store again."
+msgstr ""
+
+#: src/Admin/Settings.php:562
+msgid "Payment permissions are missing. Reconnect TLY Pay and approve the requested permissions."
+msgstr ""
+
+#: src/Admin/Settings.php:563
+msgid "Your store is inactive in TLY Pay. Activate it in your account, then reload this page."
+msgstr ""
+
+#: src/Admin/Settings.php:566
+msgid "You signed in to a different TLY Pay store than the one connected to this website. Disconnect first before connecting another store. Your previous settings were kept."
+msgstr ""
+
+#: src/Admin/Settings.php:567
+msgid "Payment notifications are not fully set up. Reconnect your TLY Pay account."
+msgstr ""
+
+#: src/Admin/Settings.php:569
+msgid "Payment notifications for this website were not found in TLY Pay. Reconnect TLY Pay to restore them."
+msgstr ""
+
+#: src/Admin/Settings.php:570
+msgid "Your payment notification settings changed in TLY Pay. Reconnect TLY Pay to update them."
+msgstr ""
+
+#: src/Admin/Settings.php:572
+msgid "Payment notifications are disabled in TLY Pay. Enable them in your account, then reload this page."
+msgstr ""
+
+#: src/Admin/Settings.php:574
+msgid "TLY Pay needs a public https:// address to send payment notifications, so local or IP addresses such as http://127.0.0.1 cannot be connected. Set your WordPress Address and Site Address in Settings > General to a public https:// URL, then connect again."
+msgstr ""
+
+#: src/Admin/Settings.php:575
+msgid "Change your permalink structure from Plain to another option under Settings > Permalinks so TLY Pay can send payment updates to your site."
+msgstr ""
+
+#: src/Admin/Settings.php:579
+msgid "TLY Pay is temporarily unavailable. Your connection is still saved. Reload this page to check again."
+msgstr ""
+
+#. translators: %s: TLY Pay API host name, such as api.example.com.
+#: src/Admin/Settings.php:582
+#, php-format
+msgid "Your website could not reach TLY Pay at %s. Check with your hosting provider that outbound HTTPS is allowed and SSL certificates are up to date, then try again. Your previous settings were kept."
+msgstr ""
+
+#: src/Admin/Settings.php:586
+msgid "WordPress could not save your settings. Try again. Your previous settings were kept."
+msgstr ""
+
+#: src/Admin/Settings.php:588
+msgid "TLY Pay could not verify the connection. Reload this page to check again. If the problem continues, reconnect TLY Pay."
+msgstr ""
+
+#: src/Checkout/ActionProcessor.php:429
+msgid "TLY Pay could not confirm cancellation. Check the payment in your TLY Pay store."
+msgstr ""
+
+#. translators: %l: list of coin symbols, for example "USDT, USDC, and DAI".
+#: src/Checkout/Appearance.php:63
+msgid "Pay with %l."
+msgstr ""
+
+#: src/Checkout/Appearance.php:68
+msgid "Pay with crypto using TLY Pay."
+msgstr ""
+
+#: src/Checkout/EmbeddedCheckout.php:30
+msgid "Open this payment from the checkout page."
+msgstr ""
+
+#: src/Checkout/EmbeddedCheckout.php:46
+#: src/Checkout/EmbeddedCheckout.php:48
+msgid "Complete your donation"
+msgstr ""
+
+#: src/Checkout/EmbeddedCheckout.php:35
+msgid "Opening payment window..."
+msgstr ""
+
+#: src/Checkout/EmbeddedCheckout.php:49
+msgid "Open payment window"
+msgstr ""
+
+#: src/Checkout/EmbeddedCheckout.php:50
+msgid "Continue on TLY Pay"
+msgstr ""
+
+#: src/Checkout/Gateway.php:110
+#: src/Checkout/LegacyForm.php:104
+msgid "Choose another payment method for recurring donations."
+msgstr ""
+
+#: src/Checkout/Gateway.php:115
+msgid "Crypto payment"
+msgstr ""
+
+#: src/Checkout/Gateway.php:175
+msgid "Choose another payment method for this donation."
+msgstr ""
+
+#: src/Checkout/Gateway.php:183
+msgid "Your payment could not be opened. Please try again."
+msgstr ""
+
+#: src/Checkout/PaymentSynchronizer.php:367
+msgid "A partial payment was received. The balance is still due."
+msgstr ""
+
+#: src/Checkout/PaymentSynchronizer.php:368
+msgid "The donor paid more than the donation amount. Review the payment in TLY Pay."
+msgstr ""
+
+#: src/Checkout/PaymentSynchronizer.php:369
+msgid "Review this payment in TLY Pay."
+msgstr ""
+
+#: src/Plugin.php:52
+msgid "TLY Pay requires a single-site WordPress installation."
+msgstr ""
+
+#. translators: %s: lowest supported GiveWP version, for example 4.16.8.
+#: src/Plugin.php:62
+#, php-format
+msgid "TLY Pay requires GiveWP %s or a later 4.x release."
+msgstr ""
+
+#: tly-pay-for-givewp.php:37
+msgid "TLY Pay for GiveWP is missing its vendor directory. Install the release ZIP instead of the source tree."
+msgstr ""

@@ -1,0 +1,15 @@
+{
+    "name": "tly-pay/tly-pay-for-givewp",
+    "description": "Accept one-time crypto donations in GiveWP, paid straight to your own wallet.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.3",
+        "brick/math": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TlyPay\\GiveWp\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,606 @@
+/* TLY Pay section of Donations > Settings > Payment Gateways. */
+.tlypay-givewp-admin,
+.tlypay-givewp-panels {
+	max-width: 960px;
+}
+
+.tlypay-givewp-admin {
+	display: grid;
+	gap: 16px;
+	margin: 8px 0 16px;
+}
+
+.tlypay-givewp-admin .notice {
+	margin: 0;
+}
+
+/* GiveWP prints a table; the account and the panels each fill a row. */
+.form-table tr.tlypay-givewp-row > td {
+	padding: 0 0 16px;
+}
+
+.tlypay-givewp-panels {
+	display: grid;
+	gap: 16px;
+}
+
+/* Header. */
+.tlypay-givewp-hero {
+	display: flex;
+	align-items: flex-start;
+	gap: 18px;
+	padding: 24px;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	background: linear-gradient(135deg, #f5f8ff 0%, #fff 55%);
+}
+
+.tlypay-givewp-hero__mark {
+	flex: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 60px;
+	height: 60px;
+	border-radius: 16px;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, 0.08), 0 0 0 1px rgba(89, 137, 254, 0.18);
+}
+
+.tlypay-givewp-hero__mark img {
+	width: 48px;
+	height: auto;
+}
+
+.tlypay-givewp-hero__body {
+	min-width: 0;
+}
+
+.tlypay-givewp-admin .tlypay-givewp-hero__title {
+	margin: 2px 0 4px;
+	padding: 0;
+	font-size: 20px;
+	line-height: 1.3;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.tlypay-givewp-hero__subtitle {
+	margin: 0;
+	font-size: 13px;
+	color: #646970;
+}
+
+.tlypay-givewp-hero__status {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-top: 14px;
+}
+
+.tlypay-givewp-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1;
+}
+
+.tlypay-givewp-status__dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: currentcolor;
+}
+
+.tlypay-givewp-status--ok {
+	color: #0a7d4b;
+	background: #e6f6ee;
+}
+
+.tlypay-givewp-status--pending {
+	color: #9a5b00;
+	background: #fff4e0;
+}
+
+.tlypay-givewp-status--warn {
+	color: #b32d2e;
+	background: #fcebeb;
+}
+
+.tlypay-givewp-status--off {
+	color: #3c5bb5;
+	background: #e9effe;
+}
+
+/* Panels. */
+.tlypay-givewp-panel {
+	padding: 24px;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	background: #fff;
+}
+
+.tlypay-givewp-admin .tlypay-givewp-panel__title,
+.tlypay-givewp-panels .tlypay-givewp-panel__title {
+	margin: 0 0 8px;
+	padding: 0;
+	font-size: 16px;
+	line-height: 1.3;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.tlypay-givewp-panel p {
+	margin: 0 0 12px;
+	color: #3c434a;
+}
+
+.tlypay-givewp-panel ol {
+	margin: 0 0 12px 20px;
+	color: #3c434a;
+}
+
+.tlypay-givewp-panel ol li {
+	margin-bottom: 6px;
+}
+
+.tlypay-givewp-panel .tlypay-givewp-panel__hint {
+	font-size: 12px;
+	color: #646970;
+}
+
+.tlypay-givewp-panel .tlypay-givewp-panel__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin: 16px 0 0;
+}
+
+.tlypay-givewp-panel > :last-child {
+	margin-bottom: 0;
+}
+
+.tlypay-givewp-advanced {
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.tlypay-givewp-advanced > summary {
+	width: max-content;
+	font-weight: 600;
+	color: #3c434a;
+	cursor: pointer;
+}
+
+.tlypay-givewp-advanced[open] > summary {
+	margin-bottom: 12px;
+}
+
+.tlypay-givewp-advanced p:last-child {
+	margin-bottom: 0;
+}
+
+.tlypay-givewp-panel .button.tlypay-givewp-danger {
+	border-color: #d63638;
+	color: #b32d2e;
+}
+
+/* Checkout mode cards. */
+.tlypay-givewp-choice {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 12px;
+	margin: 0 0 16px;
+	padding: 0;
+	border: 0;
+}
+
+.tlypay-givewp-choice__option {
+	position: relative;
+	display: block;
+	margin: 0;
+}
+
+.tlypay-givewp-choice__input,
+.tlypay-givewp-coin__input,
+.tlypay-givewp-switch__input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	border: 0;
+}
+
+.tlypay-givewp-choice__card {
+	position: relative;
+	display: block;
+	height: 100%;
+	box-sizing: border-box;
+	padding: 14px 44px 14px 16px;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	background: #fff;
+	cursor: pointer;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tlypay-givewp-choice__card:hover {
+	border-color: #8c8f94;
+}
+
+.tlypay-givewp-choice__input:checked + .tlypay-givewp-choice__card {
+	border-color: #5989fe;
+	background: #f5f8ff;
+	box-shadow: 0 0 0 1px #5989fe;
+}
+
+.tlypay-givewp-choice__input:focus-visible + .tlypay-givewp-choice__card {
+	box-shadow: 0 0 0 1px #5989fe, 0 0 0 4px rgba(89, 137, 254, 0.3);
+}
+
+.tlypay-givewp-choice__title {
+	display: block;
+	margin: 0 0 4px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.tlypay-givewp-choice__text {
+	display: block;
+	font-size: 12px;
+	line-height: 1.5;
+	color: #646970;
+}
+
+.tlypay-givewp-choice__check {
+	position: absolute;
+	top: 14px;
+	right: 14px;
+	box-sizing: border-box;
+	width: 18px;
+	height: 18px;
+	border: 2px solid #c3c4c7;
+	border-radius: 50%;
+	background: #fff;
+}
+
+.tlypay-givewp-choice__input:checked + .tlypay-givewp-choice__card .tlypay-givewp-choice__check {
+	border-color: #5989fe;
+	background: radial-gradient(circle, #5989fe 0 4px, transparent 5px);
+}
+
+/* Preview of the payment option as checkout shows it. */
+.tlypay-givewp-stage {
+	position: relative;
+	margin: 4px 0 20px;
+	padding: 36px 20px 20px;
+	border-radius: 10px;
+	background-color: #f6f7f8;
+	background-image: radial-gradient(#e3e5e8 1px, transparent 1px);
+	background-size: 14px 14px;
+}
+
+.tlypay-givewp-stage__label {
+	position: absolute;
+	top: 12px;
+	left: 14px;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: #646970;
+}
+
+.tlypay-givewp-preview {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	max-width: 560px;
+	margin: 0 auto;
+	padding: 14px 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	background: #fff;
+}
+
+.tlypay-givewp-preview__radio {
+	flex: none;
+	box-sizing: border-box;
+	width: 16px;
+	height: 16px;
+	margin-top: 2px;
+	border: 2px solid #1d2327;
+	border-radius: 50%;
+	background: radial-gradient(circle, #1d2327 0 3px, transparent 4px);
+}
+
+#tlypay-givewp-preview {
+	display: grid;
+	gap: 10px;
+}
+
+.tlypay-givewp-preview__body {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 12px;
+	min-width: 0;
+}
+
+.tlypay-givewp-preview__form {
+	flex-basis: 100%;
+	font-size: 11px;
+	color: #646970;
+}
+
+.tlypay-givewp-preview__title {
+	color: #1d2327;
+}
+
+.tlypay-givewp-preview__icons {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.tlypay-givewp-preview__icons:empty {
+	display: none;
+}
+
+.tlypay-givewp-preview__icons img {
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+}
+
+.tlypay-givewp-preview__names {
+	flex-basis: 100%;
+	font-size: 13px;
+	color: #3c434a;
+}
+
+/* Coin tiles. */
+.tlypay-givewp-picker {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 18px 36px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.tlypay-givewp-panel .tlypay-givewp-picker__title {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 8px;
+	font-size: 12px;
+	font-weight: 600;
+	color: #3c434a;
+}
+
+.tlypay-givewp-picker__dot {
+	flex: none;
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: #1a7f37;
+}
+
+.tlypay-givewp-picker__dot--off {
+	background: none;
+	box-shadow: inset 0 0 0 1.5px #c3c4c7;
+}
+
+.tlypay-givewp-picker__coins {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.tlypay-givewp-coin {
+	position: relative;
+	display: block;
+	margin: 0;
+	cursor: pointer;
+	user-select: none;
+}
+
+.tlypay-givewp-coin__tile {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	box-sizing: border-box;
+	width: 72px;
+	height: 68px;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	background: #fff;
+	transition: border-color 0.12s, background 0.12s, box-shadow 0.12s;
+}
+
+.tlypay-givewp-coin__icon {
+	display: block;
+	width: 26px;
+	height: 26px;
+}
+
+.tlypay-givewp-coin__name {
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	line-height: 1;
+	color: #3c434a;
+}
+
+.tlypay-givewp-coin__check {
+	position: absolute;
+	top: -6px;
+	right: -6px;
+	display: grid;
+	place-items: center;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #4a78eb;
+	box-shadow: 0 0 0 2px #fff;
+	transform: scale(0);
+	transition: transform 0.12s ease-out;
+}
+
+.tlypay-givewp-coin__check svg {
+	width: 10px;
+	height: 10px;
+}
+
+.tlypay-givewp-coin:hover .tlypay-givewp-coin__tile {
+	border-color: #8c8f94;
+}
+
+.tlypay-givewp-coin__input:checked + .tlypay-givewp-coin__tile {
+	border-color: #5989fe;
+	background: #f5f8ff;
+	box-shadow: inset 0 0 0 1px #5989fe;
+}
+
+.tlypay-givewp-coin__input:checked + .tlypay-givewp-coin__tile .tlypay-givewp-coin__check {
+	transform: none;
+}
+
+.tlypay-givewp-coin__input:focus-visible + .tlypay-givewp-coin__tile {
+	outline: 2px solid #4a78eb;
+	outline-offset: 2px;
+}
+
+.tlypay-givewp-panel .tlypay-givewp-note {
+	margin: 14px 0 0;
+	padding: 9px 12px;
+	border-radius: 8px;
+	background: #f6f7f7;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.tlypay-givewp-note[hidden] {
+	display: none;
+}
+
+/* Coin names and the label link. */
+.tlypay-givewp-text {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px 32px;
+	margin-top: 20px;
+	padding-top: 18px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.tlypay-givewp-text .tlypay-givewp-panel__hint {
+	margin: 0;
+}
+
+.tlypay-givewp-switch {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 30px;
+	cursor: pointer;
+}
+
+.tlypay-givewp-switch__track {
+	position: relative;
+	flex: none;
+	width: 34px;
+	height: 20px;
+	border-radius: 99px;
+	background: #c3c4c7;
+	transition: background 0.12s;
+}
+
+.tlypay-givewp-switch__track::after {
+	content: "";
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+	transition: transform 0.12s;
+}
+
+.tlypay-givewp-switch__input:checked + .tlypay-givewp-switch__track {
+	background: #4a78eb;
+}
+
+.tlypay-givewp-switch__input:checked + .tlypay-givewp-switch__track::after {
+	transform: translateX(14px);
+}
+
+.tlypay-givewp-switch__input:focus-visible + .tlypay-givewp-switch__track {
+	outline: 2px solid #4a78eb;
+	outline-offset: 2px;
+}
+
+/* The quiet store sync. */
+.tlypay-givewp-actions {
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 16px;
+}
+
+.tlypay-givewp-sync {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 0;
+	border: 0;
+	background: none;
+	color: #2271b1;
+	font: inherit;
+	cursor: pointer;
+}
+
+.tlypay-givewp-sync:hover {
+	color: #135e96;
+	text-decoration: underline;
+}
+
+.tlypay-givewp-sync:disabled {
+	color: #8c8f94;
+	cursor: default;
+}
+
+.tlypay-givewp-sync svg {
+	width: 16px;
+	height: 16px;
+}
+
+@media (max-width: 600px) {
+
+	.tlypay-givewp-hero,
+	.tlypay-givewp-panel {
+		padding: 16px;
+	}
+
+	.tlypay-givewp-hero__mark {
+		width: 48px;
+		height: 48px;
+	}
+}

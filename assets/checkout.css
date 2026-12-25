@@ -1,0 +1,25 @@
+.tlypay-givewp-method {
+	margin: 0 0 1.25em;
+}
+
+/* The visual form builder already pads each gateway's fields. */
+.givewp-fields-gateways__gateway__fields .tlypay-givewp-method {
+	margin-bottom: 0;
+}
+
+.tlypay-givewp-method small {
+	display: block;
+	margin-top: 0.35em;
+}
+
+.tlypay-givewp-coins {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25em;
+	max-width: 100%;
+}
+
+.tlypay-givewp-coins img {
+	width: 24px;
+	height: 24px;
+}
